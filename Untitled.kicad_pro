@@ -426,17 +426,17 @@
     "top_level_sheets": [
       {
         "filename": "Untitled.kicad_sch",
-        "name": "Untitled",
+        "name": "Distance Sensor",
         "uuid": "83838b04-f7bb-4bca-91a6-ea8dd63300b6"
       }
     ],
-    "used_designators": "#PWR1-19,C1-7,R1-8,RV1-2,U1-4",
+    "used_designators": "#FLG1-4,#PWR1-29,C1-7,H1-4,J1-2,R1-8,RV1-2,TP2-16,U1-4",
     "variants": []
   },
   "sheets": [
     [
       "83838b04-f7bb-4bca-91a6-ea8dd63300b6",
-      "Untitled"
+      "Distance Sensor"
     ]
   ],
   "text_variables": {},
