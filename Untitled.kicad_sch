@@ -12,514 +12,6 @@
 		(comment 2 "Hong Li")
 	)
 	(lib_symbols
-		(symbol "2026-12-02_18-10-33:TCND5000"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CR"
-				(at 13.97 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "TCND5000"
-				(at 15.24 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "TCND5000_VIS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/doc?83795"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TCND5000"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TCND5000_VIS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TCND5000_0_1"
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -7.62)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 10.16 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 10.16 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -7.62) (xy 20.32 -7.62)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 -1.27) (xy 10.16 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 -3.81) (xy 11.43 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0) (xy 10.16 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -3.81) (xy 11.43 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -5.08) (xy 10.16 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 -1.27) (xy 8.89 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 -2.8575) (xy 12.065 -3.175) (xy 11.7475 -3.4925)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.7475 -1.905) (xy 12.3825 -2.2225) (xy 12.065 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 -4.1275) (xy 11.7475 -3.175)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 13.0175 -3.175) (xy 12.065 -2.2225)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 14.9225 -3.175) (xy 15.5575 -2.8575) (xy 15.24 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.24 -4.1275) (xy 15.875 -3.81) (xy 15.5575 -3.4925)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.1925 -1.905) (xy 15.24 -2.8575)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 -1.27) (xy 19.05 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 -2.8575) (xy 15.5575 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 0) (xy 17.78 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -3.81) (xy 16.51 -1.27)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -5.08) (xy 17.78 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 19.05 -1.27) (xy 17.78 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 19.05 -3.81) (xy 16.51 -3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 2.54) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 0) (xy 17.78 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 -5.08) (xy 17.78 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 -7.62) (xy 20.32 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 7.62)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 27.94 -5.08 180)
-					(length 7.62)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 27.94 0 180)
-					(length 7.62)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint_Probe"
 			(pin_numbers
 				(hide yes)
@@ -1624,25 +1116,6 @@
 				)
 			)
 			(symbol "OPA27_1_1"
-				(pin no_connect line
-					(at 13.97 11.43 180)
-					(length 3.81)
-					(hide yes)
-					(name "Offset_Trim"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -1697,25 +1170,6 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 13.97 6.35 180)
-					(length 3.81)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at -2.54 -7.62 90)
 					(length 3.81)
@@ -1752,18 +1206,499 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 13.97 8.89 180)
-					(length 3.81)
-					(hide yes)
-					(name "Offset_Trim"
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Distance_Sensor:TCND5000"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 13.97 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "TCND5000"
+				(at 15.24 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "Distance_Sensor:TCND5000_VIS"
+				(at -2.286 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/doc?83795"
+				(at 0 9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TCND5000"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TCND5000_VIS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TCND5000_0_1"
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 7.62 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 10.16 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 10.16 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 20.32 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 -1.27) (xy 10.16 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 -3.81) (xy 11.43 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 10.16 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -3.81) (xy 11.43 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 10.16 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.43 -1.27) (xy 8.89 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.43 -2.8575) (xy 12.065 -3.175) (xy 11.7475 -3.4925)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.7475 -1.905) (xy 12.3825 -2.2225) (xy 12.065 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -4.1275) (xy 11.7475 -3.175)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 13.0175 -3.175) (xy 12.065 -2.2225)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 14.9225 -3.175) (xy 15.5575 -2.8575) (xy 15.24 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 15.24 -4.1275) (xy 15.875 -3.81) (xy 15.5575 -3.4925)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.1925 -1.905) (xy 15.24 -2.8575)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.51 -1.27) (xy 19.05 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.51 -2.8575) (xy 15.5575 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 17.78 0) (xy 17.78 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 17.78 -3.81) (xy 16.51 -1.27)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 17.78 -5.08) (xy 17.78 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 19.05 -1.27) (xy 17.78 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 19.05 -3.81) (xy 16.51 -3.81)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 20.32 2.54) (xy 7.62 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 20.32 0) (xy 17.78 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 20.32 -5.08) (xy 17.78 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 20.32 -7.62) (xy 20.32 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TCND5000_1_1"
+				(pin passive line
+					(at 0 0 0)
+					(length 7.62)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "8"
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -5.08 180)
+					(length 7.62)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 0 180)
+					(length 7.62)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1887,598 +1822,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "OPA27_1"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 3.81 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "${SIM.PARAMS}"
-				(at 3.81 -3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "PCM_JLCPCB:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at -1.27 23.876 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa27.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1796834182947&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa27"
-				(at -1.27 23.876 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Operational amplifier, single"
-				(at 2.286 24.892 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
-				(at -0.254 24.892 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "SUBCKT"
-				(at 1.27 23.114 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
-				(at -1.27 23.876 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Name" "kicad_builtin_opamp"
-				(at -1.27 23.622 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "OPA27GU/2K5"
-				(at 0.254 23.622 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "simulation"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "OPA27_1_0_1"
-				(polyline
-					(pts
-						(xy 5.08 0) (xy -5.08 5.08) (xy -5.08 -5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "OPA27_1_1_1"
-				(pin no_connect line
-					(at 13.97 11.43 180)
-					(length 3.81)
-					(hide yes)
-					(name "Offset_Trim"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 6.35 180)
-					(length 3.81)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 8.89 180)
-					(length 3.81)
-					(hide yes)
-					(name "Offset_Trim"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "OPA27_2"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 3.81 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "${SIM.PARAMS}"
-				(at 3.81 -3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "PCM_JLCPCB:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at -1.27 23.876 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa27.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1796834182947&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Fopa27"
-				(at -1.27 23.876 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Operational amplifier, single"
-				(at 2.286 24.892 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=in+ 2=in- 3=vcc 4=vee 5=out"
-				(at -0.254 24.892 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "SUBCKT"
-				(at 1.27 23.114 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
-				(at -1.27 23.876 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Name" "kicad_builtin_opamp"
-				(at -1.27 23.622 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "OPA27GU/2K5"
-				(at 0.254 23.622 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "simulation"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "OPA27_2_0_1"
-				(polyline
-					(pts
-						(xy 5.08 0) (xy -5.08 5.08) (xy -5.08 -5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "OPA27_2_1_1"
-				(pin no_connect line
-					(at 13.97 11.43 180)
-					(length 3.81)
-					(hide yes)
-					(name "Offset_Trim"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 6.35 180)
-					(length 3.81)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 8.89 180)
-					(length 3.81)
-					(hide yes)
-					(name "Offset_Trim"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3742,10 +3085,6 @@
 	(no_connect
 		(at 218.44 59.69)
 		(uuid "b7e51233-bad5-4b36-9bcd-cc7bab6f9ddf")
-	)
-	(no_connect
-		(at 176.53 125.73)
-		(uuid "d133613e-ce08-4a18-bf3e-ff3590a4173e")
 	)
 	(wire
 		(pts
@@ -5139,7 +4478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "036e41a8-7e40-4eb4-bc11-c0fe87899e59")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR05"
 			(at 92.71 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5199,7 +4538,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR03")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -5297,7 +4636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0670c7cc-5528-42cf-8e30-7681b6411007")
-		(property "Reference" "TP8"
+		(property "Reference" "TP9"
 			(at 223.52 47.9424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5369,7 +4708,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP8")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -5464,7 +4803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c4245e5-0f78-480b-b663-463209b7c65e")
-		(property "Reference" "R4"
+		(property "Reference" "R3"
 			(at 134.62 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5537,7 +4876,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "R4")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -5554,7 +4893,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c47a0aa-d131-4341-85f4-690129b4df65")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR013"
 			(at 156.21 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5614,7 +4953,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR08")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -5632,7 +4971,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ccc64ea-fba0-45cb-b610-15289ecb1d25")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR011"
 			(at 146.05 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -5692,7 +5031,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR027")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -5710,7 +5049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f1d38c7-836e-41ab-b6cd-971028bcf152")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR06"
 			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -5770,7 +5109,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR04")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -5788,7 +5127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f36e8df-8c67-409c-bf61-f12dc5535ed3")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR016"
 			(at 162.56 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5848,7 +5187,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR010")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -5866,7 +5205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15b30c7e-cbb8-4a81-a82f-372e5dfa756f")
-		(property "Reference" "C8"
+		(property "Reference" "C2"
 			(at 100.33 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6084,7 +5423,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C8")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -6124,7 +5463,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PV36W202:POT_PV36W_MUR"
+		(property "Footprint" "Distance_Sensor:POT_PV36W_MUR"
 			(at 218.44 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6242,7 +5581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ce4e6cb-a8bc-46dd-9b76-7747c3f2d6aa")
-		(property "Reference" "TP7"
+		(property "Reference" "TP15"
 			(at 270.51 44.1324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6314,7 +5653,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP7")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -6409,7 +5748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2509105f-8b90-4865-922a-241dc6039a5d")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR010"
 			(at 135.89 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -6469,7 +5808,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR026")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6487,7 +5826,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25f3a12b-8cf9-4dd8-9f55-58861270b7cf")
-		(property "Reference" "TP10"
+		(property "Reference" "TP6"
 			(at 148.59 83.5024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6559,7 +5898,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP10")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -6577,7 +5916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29b3016f-a2ba-4537-be55-0355a644861e")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR021"
 			(at 232.41 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6637,7 +5976,95 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR023")
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Distance_Sensor:TCND5000")
+		(at 31.75 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d263a8b-87ac-41a6-8994-fece60337a32")
+		(property "Reference" "CR1"
+			(at 45.72 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TCND5000"
+			(at 45.72 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Distance_Sensor:TCND5000_VIS"
+			(at 29.464 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?83795"
+			(at 31.75 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 31.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16850d87-7b03-4ab7-985f-c7f352123732")
+		)
+		(pin "2"
+			(uuid "31c6df20-884a-486d-a2ae-8bacfd329d74")
+		)
+		(pin "3"
+			(uuid "28edabae-b9ea-4d1b-918f-839c0ffdf711")
+		)
+		(pin "4"
+			(uuid "f9e89ea2-fd36-4a2b-a6bf-87b38328ed2a")
+		)
+		(instances
+			(project "Untitled"
+				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
+					(reference "CR1")
 					(unit 1)
 				)
 			)
@@ -6735,7 +6162,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39546779-22cf-45fb-afdd-6fc07ece4d5d")
-		(property "Reference" "TP6"
+		(property "Reference" "TP8"
 			(at 222.25 70.8024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6807,7 +6234,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP6")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -6902,7 +6329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40e08b7c-8bac-467b-8064-d9e79d3f9acb")
-		(property "Reference" "C13"
+		(property "Reference" "C6"
 			(at 259.08 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7120,7 +6547,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C13")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -7160,7 +6587,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PV36W202:POT_PV36W_MUR"
+		(property "Footprint" "Distance_Sensor:POT_PV36W_MUR"
 			(at 215.9 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7278,7 +6705,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ac0ac27-d678-42ec-a319-1e12dba68997")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR023"
 			(at 238.76 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7338,7 +6765,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR019")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -7536,7 +6963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f1fa479-ec03-4273-98ad-699c11610ec2")
-		(property "Reference" "TP16"
+		(property "Reference" "TP1"
 			(at 17.78 80.9624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +7035,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP16")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -7626,7 +7053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55078fde-6031-4d70-b4a6-2ea3db4f92f2")
-		(property "Reference" "C12"
+		(property "Reference" "C7"
 			(at 259.08 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7844,7 +7271,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C12")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -7862,7 +7289,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55c3b30d-5a4b-45e0-81c1-4ad05e74bb72")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR022"
 			(at 232.41 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7922,7 +7349,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR024")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7940,7 +7367,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5702d929-9f85-408b-81ad-4515816e37df")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR026"
 			(at 238.76 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8000,7 +7427,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR025")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8017,7 +7444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a0eed57-2c6a-4bae-9401-896f772a88fb")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG04"
 			(at 247.65 132.715 0)
 			(hide yes)
 			(show_name no)
@@ -8077,7 +7504,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#FLG03")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -8095,7 +7522,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c29681f-22da-4848-a3a6-62fee2210403")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR08"
 			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8155,7 +7582,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR06")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -8172,7 +7599,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d1bbccb-66ae-449b-b062-ab0ba5f52a94")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR027"
 			(at 251.46 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8232,7 +7659,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR014")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -8410,7 +7837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69b8cad9-d6ea-4342-9474-c9d96e6db8cd")
-		(property "Reference" "TP4"
+		(property "Reference" "TP5"
 			(at 147.32 47.9424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8482,7 +7909,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP4")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -8499,7 +7926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c31e5f9-e403-456e-8dd3-7878e29113a0")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR015"
 			(at 162.56 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8559,7 +7986,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR09")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -8576,7 +8003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "738ce1a3-7b3d-4a15-bd1f-588acb459a74")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 264.16 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8649,7 +8076,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8666,7 +8093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73c7cd1a-2a6c-4753-9deb-3685e4ef0d16")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 210.82 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8739,7 +8166,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -8834,7 +8261,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75ee1fd6-dcdf-4a37-acb2-0109bcbed931")
-		(property "Reference" "TP3"
+		(property "Reference" "TP4"
 			(at 116.84 72.0724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8906,7 +8333,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP3")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -8924,7 +8351,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "769cfac5-498c-4955-bcf0-73ab951942f7")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR025"
 			(at 238.76 127 0)
 			(hide yes)
 			(show_name no)
@@ -8984,7 +8411,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR022")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -9002,7 +8429,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77c183fe-f11b-4812-8a8a-d6b4e60ce94a")
-		(property "Reference" "C11"
+		(property "Reference" "C5"
 			(at 170.18 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9220,7 +8647,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C11")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9238,7 +8665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a3cf04a-9dc0-4712-8702-a6301612a8ef")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR030"
 			(at 256.54 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9298,7 +8725,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR017")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -9316,7 +8743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e108ad6-7ba5-47f6-bfb7-c38935c8bfb8")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR03"
 			(at 59.69 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9376,7 +8803,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR030")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9511,20 +8938,11 @@
 		(pin "6"
 			(uuid "9ab22e70-4fb4-4ce8-9895-07a65f9d5bde")
 		)
-		(pin "5"
-			(uuid "a6aa151b-9783-472b-bef5-0ffb034a4225")
-		)
 		(pin "2"
 			(uuid "d8b74ecc-9134-41c3-b89b-7d48240511a4")
 		)
 		(pin "7"
 			(uuid "9df70b21-91d9-4f4b-9278-ec857afc5661")
-		)
-		(pin "8"
-			(uuid "e93a98c5-b280-42f8-82dc-37b1ff06cc9b")
-		)
-		(pin "1"
-			(uuid "ea0d4379-c3a2-46cc-a7a2-e9c46211acbf")
 		)
 		(instances
 			(project "Untitled"
@@ -9547,7 +8965,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81729097-f562-472c-9bbc-d8e94e260162")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR028"
 			(at 251.46 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9607,7 +9025,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR015")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -9625,7 +9043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "860b0de3-4ba3-4ef6-a774-cd6238fcbe9f")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR020"
 			(at 204.47 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9685,7 +9103,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR018")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9703,7 +9121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c339553-5e9b-4bcd-9421-d162303e73f7")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR09"
 			(at 118.11 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9763,7 +9181,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR021")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -9780,7 +9198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e628a71-7132-42b3-9e94-f393a84c64f1")
-		(property "Reference" "R11"
+		(property "Reference" "R5"
 			(at 207.01 81.788 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9853,7 +9271,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "R11")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -9871,7 +9289,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f01c5b8-a30a-43c0-b089-8512db0f8192")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR012"
 			(at 152.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9931,7 +9349,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR020")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9949,7 +9367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b67d9d1-0827-4a58-b6b3-e4c11ffc9107")
-		(property "Reference" "TP14"
+		(property "Reference" "TP11"
 			(at 226.06 122.8724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10021,7 +9439,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP14")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -10038,7 +9456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f7aa5e8-2770-4f07-bcf8-d8a3f7323f89")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 177.8 61.468 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10111,7 +9529,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -10129,7 +9547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a85961d3-4968-4d61-8ddf-f734a078ed9d")
-		(property "Reference" "TP12"
+		(property "Reference" "TP10"
 			(at 224.79 139.3824 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10201,14 +9619,13 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP12")
+					(reference "TP10")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "OPA27_1")
 		(lib_id "Distance_Sensor:OPA27")
 		(at 165.1 76.2 0)
 		(unit 1)
@@ -10338,15 +9755,6 @@
 		(pin "3"
 			(uuid "ee08931a-956a-4487-a055-51a9618e1e41")
 		)
-		(pin "1"
-			(uuid "e00e109b-c7cb-4045-bf7f-7db0c50b37e9")
-		)
-		(pin "5"
-			(uuid "aacb06c6-55c3-4680-a198-11445a0c4762")
-		)
-		(pin "8"
-			(uuid "33fa515d-e2ef-4d0b-9102-9445fcdd25aa")
-		)
 		(pin "6"
 			(uuid "415da566-5c3b-4fb7-bf24-25ceb609b631")
 		)
@@ -10373,7 +9781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9a3c0b3-ca47-40a8-867a-625a810a0347")
-		(property "Reference" "TP5"
+		(property "Reference" "TP7"
 			(at 194.31 69.5324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10445,7 +9853,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP5")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -10555,7 +9963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0d72302-d3b6-41a3-9823-f62fb09bbdea")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG03"
 			(at 245.11 144.145 0)
 			(hide yes)
 			(show_name no)
@@ -10615,7 +10023,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#FLG04")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -10633,7 +10041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4342401-4ce6-4ead-9877-6996da6b16de")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR04"
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10693,7 +10101,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR05")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -10710,7 +10118,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7e4a7ab-efa4-44e7-a6d7-f57c9f90ab54")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR017"
 			(at 167.64 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10770,7 +10178,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR011")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -10788,7 +10196,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7ea6fe2-038f-44e4-bc3a-d4af77c59174")
-		(property "Reference" "TP11"
+		(property "Reference" "TP3"
 			(at 114.3 84.7724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10860,7 +10268,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP11")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -10878,7 +10286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bab57730-3c5a-4e85-9f7d-46ae199a9fc1")
-		(property "Reference" "C9"
+		(property "Reference" "C1"
 			(at 100.33 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11096,7 +10504,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C9")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -11114,7 +10522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be8ff7a4-22f1-4c3d-bc83-929894a5631b")
-		(property "Reference" "TP9"
+		(property "Reference" "TP13"
 			(at 234.95 84.7724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11186,7 +10594,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP9")
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -11204,7 +10612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0912a04-7934-4eeb-9b99-d500e945f769")
-		(property "Reference" "TP15"
+		(property "Reference" "TP12"
 			(at 233.68 113.9824 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11276,7 +10684,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP15")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -11372,7 +10780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c41b9bf4-60c8-4e69-b19d-b29b226805d7")
-		(property "Reference" "C1"
+		(property "Reference" "C3"
 			(at 111.76 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11445,7 +10853,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -11463,7 +10871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0d66f4b-eaaa-4f57-b213-8a22275bfaec")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR024"
 			(at 238.76 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11523,7 +10931,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR013")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -11541,7 +10949,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ddfcd0a1-d84d-4b52-9a40-d2c69941391c")
-		(property "Reference" "C10"
+		(property "Reference" "C4"
 			(at 170.18 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11759,95 +11167,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "2026-12-02_18-10-33:TCND5000")
-		(at 59.69 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ded09994-105f-46be-bcf5-de9dbb090354")
-		(property "Reference" "CR1"
-			(at 45.72 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "TCND5000"
-			(at 45.72 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Distance_Sensor:TCND5000_VIS"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?83795"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "999429bf-99b4-4dc9-8116-720e4a83866c")
-		)
-		(pin "4"
-			(uuid "419abaca-bebb-4ca8-ab96-cc4bc3881bf0")
-		)
-		(pin "1"
-			(uuid "27b09da4-6df5-4246-be68-f88246a21d47")
-		)
-		(pin "3"
-			(uuid "11a11bd1-a9b9-427f-8602-33db0a81cc3f")
-		)
-		(instances
-			(project "Untitled"
-				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "CR1")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -11864,7 +11184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e82ee8d3-fc7a-4945-84c0-512e47e9a1eb")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR029"
 			(at 256.54 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -11924,7 +11244,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR016")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -11942,7 +11262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebf514b4-6501-4564-b6de-696dbe4d2541")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR014"
 			(at 156.21 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12002,7 +11322,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR028")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -12020,7 +11340,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed2012c5-102a-4708-b72e-9a2664e6cf90")
-		(property "Reference" "TP13"
+		(property "Reference" "TP14"
 			(at 238.76 129.2224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12092,7 +11412,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "TP13")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -12132,7 +11452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "2060_452_998_404-2:WAGO_2060-452_998-404"
+		(property "Footprint" "Distance_Sensor:WAGO_2060-452_998-404"
 			(at 255.27 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -12220,7 +11540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "2060_452_998_404-2:WAGO_2060-452_998-404"
+		(property "Footprint" "Distance_Sensor:WAGO_2060-452_998-404"
 			(at 255.27 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12365,7 +11685,6 @@
 		)
 	)
 	(symbol
-		(lib_name "OPA27_2")
 		(lib_id "Distance_Sensor:OPA27")
 		(at 254 72.39 0)
 		(unit 1)
@@ -12487,22 +11806,13 @@
 			)
 		)
 		(pin "5"
-			(uuid "1d5abf8e-4de4-4939-878c-6df220eda416")
-		)
-		(pin "5"
 			(uuid "3903dc4c-ba6d-4f94-92c8-e9a8387fedec")
 		)
 		(pin "7"
 			(uuid "ed88885c-9f8b-4b0a-9354-55236a14cb10")
 		)
-		(pin "8"
-			(uuid "e460e1ae-1fe1-4e4a-b88c-03c4e53d3eb3")
-		)
 		(pin "6"
 			(uuid "c579a767-118a-46cf-992b-085e8ec08a79")
-		)
-		(pin "1"
-			(uuid "a142a302-6c94-4e5e-9ba8-0d51da4debd2")
 		)
 		(pin "3"
 			(uuid "9cf852f5-16cd-4bc6-ab98-7c91b649b5f4")
@@ -12531,7 +11841,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb515df3-0fa7-4030-8c5b-ded5b08a03a0")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR019"
 			(at 167.64 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12591,7 +11901,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR029")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -12609,7 +11919,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe50b9d7-2fb7-43d0-a224-d8a7a5d34cd4")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR018"
 			(at 167.64 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12669,7 +11979,7 @@
 		(instances
 			(project "Untitled"
 				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR012")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)

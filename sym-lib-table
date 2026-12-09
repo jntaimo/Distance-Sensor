@@ -1,7 +1,7 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "2060-452_998-404") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/2060_452_998_404-2/2060-452_998-404.kicad_sym") (options "") (descr ""))
-	(lib (name "2060-453_998-404") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/2060_453_998_404/2060-453_998-404.kicad_sym") (options "") (descr ""))
+	(lib (name "2060-452_998-404") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/2060_452_998_404-2/2060-452_998-404.kicad_sym") (options "") (descr "") (disabled))
+	(lib (name "2060-453_998-404") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/2060_453_998_404/2060-453_998-404.kicad_sym") (options "") (descr "") (disabled))
 	(lib (name "Distance_Sensor") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/Distance_Sensor.kicad_sym") (options "") (descr ""))
-	(lib (name "2026-12-02_18-10-33") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/ul_TCND5000/KiCADv6/2026-12-02_18-10-33.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-12-02_18-10-33") (type "KiCad") (uri "${KIPRJMOD}/Project Libraries/ul_TCND5000/KiCADv6/2026-12-02_18-10-33.kicad_sym") (options "") (descr "") (disabled))
 )
