@@ -5674,7 +5674,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 167.64 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5695,7 +5695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay/MCT06030C1001FP500/2607821?s=N4IgjCBcoMxaBjKAzAhgGwM4FMA0IB7KAbXDBggF18AHAFyhAGU6AnASwDsBzEAX3xgAbPBBJIaLHkIkQMAJwAmACwjqIeoxYce-QfIAc80eMk58RSKQAMISgJCLrBgKwmUGczKvgABAGsAeQALAFtMO1oGSBAAVU52OkDkAFlsVEwAV1ZsPRAAWkV3SDZM6UtSN3t8fONoMShS8tkqPjagA"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071K5L/726864?s=N4IgjCBcpgnAHLKoDGUBmBDANgZwKYA0IA9lANogAMIAugL7EBMV8ArMiGpFnkaRXAA6NgAIA1gHkAFgFtcdYgAcALlBABVAHYBLFZPQBZfJlwBXAE74QjEAFomnbiotn%2BZSJQ4NidpNC4oFzdiD0oIBltHTxArXB1cFRILOnogA"
 			(at 167.64 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5717,7 +5717,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C22843"
 			(at 167.64 74.93 90)
 			(hide yes)
 			(show_name no)

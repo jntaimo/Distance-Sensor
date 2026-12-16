@@ -6511,7 +6511,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1.5k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "71b3004e-b467-47be-ac85-15d946a2f6bf")
@@ -6522,7 +6522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay/MCT06030C1001FP500/2607821?s=N4IgjCBcoMxaBjKAzAhgGwM4FMA0IB7KAbXDBggF18AHAFyhAGU6AnASwDsBzEAX3xgAbPBBJIaLHkIkQMAJwAmACwjqIeoxYce-QfIAc80eMk58RSKQAMISgJCLrBgKwmUGczKvgABAGsAeQALAFtMO1oGSBAAVU52OkDkAFlsVEwAV1ZsPRAAWkV3SDZM6UtSN3t8fONoMShS8tkqPjagA"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071K5L/726864?s=N4IgjCBcpgnAHLKoDGUBmBDANgZwKYA0IA9lANogAMIAugL7EBMV8ArMiGpFnkaRXAA6NgAIA1gHkAFgFtcdYgAcALlBABVAHYBLFZPQBZfJlwBXAE74QjEAFomnbiotn%2BZSJQ4NidpNC4oFzdiD0oIBltHTxArXB1cFRILOnogA"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6544,7 +6544,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C22843"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
