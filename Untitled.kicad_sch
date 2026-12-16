@@ -6575,84 +6575,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 214.63 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "21f944e3-2890-499d-b8f4-a65ddd54e1e6")
-		(property "Reference" "#PWR032"
-			(at 214.63 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 214.63 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "09620bd0-2d19-4ae1-9ab5-9d9c1459bddb")
-		)
-		(instances
-			(project "Untitled"
-				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 135.89 187.96 0)
 		(unit 1)
@@ -12311,6 +12233,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+15V")
+		(at 214.63 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e993544d-b9ee-44e5-b7ea-a4e49712231d")
+		(property "Reference" "#PWR036"
+			(at 214.63 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+15V"
+			(at 214.376 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+15V\""
+			(at 214.63 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6bc4f88-c56f-4a20-8e50-0e625692bcc7")
+		)
+		(instances
+			(project "Untitled"
+				(path "/83838b04-f7bb-4bca-91a6-ea8dd63300b6"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 156.21 187.96 0)
 		(unit 1)
@@ -12675,7 +12674,7 @@
 				)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "220k"
 			(at 200.66 57.912 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12696,7 +12695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERA-3AEB204V/1465909?s=N4IgjCBcpgnAHLKoDGUBmBDANgZwKYA0IA9lANogAMIAugL7EBMV8ArMiGpFnkaRRAsqAAgDWAeQAWAW1x1iABwAuUEAFUAdgEtlE9AFl8mXAFcATvhCMQAWiaduy86f5lIlDg2K2k0LlDOrsTulBAMNg4eIJa42rjKJOZ09EA"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-3EKF2203V/1746338?s=N4IgjCBcpgnAHLKoDGUBmBDANgZwKYA0IA9lANogAMIAugL7EBMV8ArMiGpFnkaRRBMWAAgDWAeQAWAW1x1iABwAuUEAFUAdgEtlE9AFl8mXAFcATvhCMQAWiaduy86f5lIlDg2K2k0LlDOrsTulBAMNg4eIJa42rjKJOZ09EA"
 			(at 200.66 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12718,7 +12717,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C473261"
+		(property "LCSC" "C22961"
 			(at 200.66 60.96 90)
 			(hide yes)
 			(show_name no)
